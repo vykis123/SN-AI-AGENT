@@ -1,0 +1,47 @@
+.vaccination-selector h2 {
+  color: #90EE90;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.selector-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.selector-label {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+}
+
+.vaccination-dropdown {
+  padding: 12px 16px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+}
+
+.vaccination-dropdown:focus {
+  outline: none;
+  border-color: #32CD32;
+  box-shadow: 0 0 0 3px rgba(50, 205, 50, 0.2);
+}
+
+.vaccination-dropdown:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.vaccination-dropdown option {
+  background: #1e3c72;
+  color: white;
+  padding: 8px;
+}

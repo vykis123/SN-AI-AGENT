@@ -1,0 +1,53 @@
+<!-- Service Portal widget HTML for vaccination registration -->
+<div class="vaccination-portal-widget">
+  <!-- Header Section -->
+  <div class="portal-header text-center" ng-if="data.hasAccess">
+    <h1 class="portal-title">Vaccination Registry Portal</h1>
+    <p class="portal-subtitle">Register for vaccination programs and manage your appointments</p>
+    <div class="user-welcome">
+      <p>Welcome, <strong>{{data.currentUser.name}}</strong></p>
+    </div>
+  </div>
+
+  <!-- Access Denied -->
+  <div class="alert alert-danger" ng-if="!data.hasAccess">
+    <h4>Access Denied</h4>
+    <p>You need the 'snc_internal' role to access the vaccination portal.</p>
+  </div>
+
+  <!-- Quick Stats -->
+  <div class="vaccination-stats row" ng-if="data.hasAccess">
+    <div class="col-md-6">
+      <div class="stat-card">
+        <div class="stat-number">{{data.totalVaccinations}}</div>
+        <div class="stat-label">Available Programs</div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="stat-card">
+        <div class="stat-number">{{data.userRegistrations}}</div>
+        <div class="stat-label">Your Registrations</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Embedded UI Page -->
+  <div class="embedded-ui-page" ng-if="data.hasAccess">
+    <div class="ui-page-container">
+      <iframe 
+        src="{{data.uiPageUrl}}" 
+        class="vaccination-ui-page-iframe"
+        frameborder="0"
+        scrolling="no">
+      </iframe>
+    </div>
+  </div>
+
+  <!-- Fallback Link -->
+  <div class="fallback-link text-center" ng-if="data.hasAccess">
+    <p>Having trouble with the embedded view?</p>
+    <a href="{{data.uiPageUrl}}" target="_blank" class="btn btn-primary">
+      Open in New Window
+    </a>
+  </div>
+</div>

@@ -1,0 +1,285 @@
+.registration-list-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.registration-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-shrink: 0; /* Prevent header from shrinking */
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.registration-list-header h2 {
+  color: #90EE90;
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.filter-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-label {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.status-filter-select {
+  padding: 8px 12px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+  min-width: 120px;
+}
+
+.status-filter-select:focus {
+  outline: none;
+  border-color: #32CD32;
+  box-shadow: 0 0 0 2px rgba(50, 205, 50, 0.2);
+}
+
+.status-filter-select:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.status-filter-select option {
+  background: #1e3c72;
+  color: white;
+  padding: 8px;
+}
+
+.no-registrations {
+  text-align: center;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  color: rgba(255, 255, 255, 0.8);
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.registration-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  overflow-y: auto;
+  flex-grow: 1;
+  max-height: calc(100vh - 350px); /* Account for header, filter controls, and margins */
+  padding-right: 8px; /* Space for scrollbar */
+}
+
+/* Custom scrollbar styling */
+.registration-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.registration-list::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.registration-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.registration-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Firefox scrollbar styling */
+.registration-list {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.3) rgba(255, 255, 255, 0.1);
+}
+
+.registration-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  flex-shrink: 0; /* Prevent cards from shrinking */
+}
+
+.registration-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.registration-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.vaccination-name {
+  color: white;
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+.status-pending {
+  background: linear-gradient(45deg, #FFA500, #FF8C00);
+  color: white;
+}
+
+.status-approved {
+  background: linear-gradient(45deg, #28A745, #20C997);
+  color: white;
+}
+
+.status-completed {
+  background: linear-gradient(45deg, #007BFF, #0056B3);
+  color: white;
+}
+
+.status-canceled {
+  background: linear-gradient(45deg, #DC3545, #B02A37);
+  color: white;
+}
+
+.registration-details {
+  margin-bottom: 15px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  flex: 1;
+}
+
+.detail-value {
+  color: white;
+  font-weight: 500;
+  text-align: right;
+  flex: 1;
+}
+
+.registration-actions {
+  margin-top: 15px;
+  text-align: right;
+}
+
+.cancel-button {
+  background: linear-gradient(45deg, #DC3545, #B02A37);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(220, 53, 69, 0.3);
+}
+
+.cancel-button:hover {
+  background: linear-gradient(45deg, #B02A37, #DC3545);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(220, 53, 69, 0.4);
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+  .registration-list-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .filter-controls {
+    align-self: stretch;
+    justify-content: space-between;
+  }
+  
+  .status-filter-select {
+    flex-grow: 1;
+    min-width: auto;
+  }
+  
+  .registration-list {
+    max-height: calc(100vh - 320px);
+    padding-right: 4px;
+  }
+  
+  .registration-card {
+    padding: 15px;
+  }
+  
+  .vaccination-name {
+    font-size: 1.1rem;
+  }
+  
+  .registration-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .status-badge {
+    align-self: flex-end;
+  }
+}
+
+/* Small mobile adjustments */
+@media (max-width: 480px) {
+  .registration-list-header h2 {
+    font-size: 1.3rem;
+  }
+  
+  .filter-label {
+    font-size: 0.9rem;
+  }
+  
+  .status-filter-select {
+    font-size: 0.85rem;
+    padding: 6px 10px;
+  }
+}

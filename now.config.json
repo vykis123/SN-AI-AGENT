@@ -1,0 +1,6 @@
+{
+  "scope": "x_872084_vaccinati",
+  "scopeId": "2661db7593c9b21074bf7ee32bba101c",
+  "name": "Vaccination",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
